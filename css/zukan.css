@@ -1,0 +1,65 @@
+body {
+    background-color: rgb(195, 252, 252);
+    margin: 40px;
+}
+table {
+    width: 600px;
+    margin: 0 auto;
+    background-color: aliceblue;
+    border-collapse: collapse;
+    border: 2px solid chocolate;
+    box-shadow: 0 4px 12px rgb(0, 162, 255);
+}
+tr:first-child td {
+    background-color: red;
+    color: aquamarine;
+    font-size: 22px;
+    padding: 10px;
+    text-align: center;
+}
+td {
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+img {
+    width: 120px;
+    height: 120px;
+    border: 2px solid rgb(64, 156, 236);
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+a {
+    color: rgb(15, 51, 92);
+    text-decoration: none;
+    display: block;
+}
+a:hover {
+    color: red;
+}
+a:hover img {
+    box-shadow: 0 4px 8px greenyellow;
+}
+tr:last-child td {
+    background-color: red;
+    padding: 16px;
+}
+button {
+    background-color: rgb(7, 94, 94);
+    color: whitesmoke;
+    border: none;
+    padding: 10px 28px;
+    border-radius: 18px;
+}
+button:hover {
+    background-color: rgb(15, 51, 92);
+    cursor: pointer;
+}
+/* 行の背景色を交互に変えます */
+tr:nth-child(2) {
+    background-color: rgb(214, 214, 255);
+}
+tr:nth-child(3) {
+    background-color: rgb(214, 255, 228);
+}
